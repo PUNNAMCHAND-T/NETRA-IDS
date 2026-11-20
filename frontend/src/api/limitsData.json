@@ -1,0 +1,615 @@
+{
+  "title": "Evasion experiments",
+  "disclaimer": "Feature-vector experiments on replayed benchmark data; not packet-level attacks.",
+  "primary_attacked_model": "XGBoost Multiclass (Seed 42)",
+  "baseline_disagreement": {
+    "total_attack_sample": 6883,
+    "consensus_flows": 6162,
+    "consensus_share": "89.52%",
+    "xgb_only_disagreement_flows": 721,
+    "rf_clean_misclassification": "182 flows (2.64% of sample)",
+    "dnn_clean_misclassification": "676 flows (9.82% of sample)",
+    "note": "At alpha=1.0 and beta=1.0, non-zero transfer in unconstrained samples represents clean baseline error, not adversarial transfer."
+  },
+  "time_stretch": [
+    {
+      "transformation": "Time Stretch",
+      "parameter": "alpha = 1.0",
+      "flows_evaluated": 6162,
+      "evaluation_subset": "Consensus (correct on all 3 models)",
+      "xgb_misclass_rate": "0.00%",
+      "rf_transfer_rate": "0.00%",
+      "dnn_transfer_rate": "0.00%",
+      "features_changed": "Duration, Active, Idle, IAT statistics (packet/byte rates / alpha)",
+      "relations_violated": "TCP Retransmission Timeouts (RTO), session keep-alive timeouts"
+    },
+    {
+      "transformation": "Time Stretch",
+      "parameter": "alpha = 1.25",
+      "flows_evaluated": 6162,
+      "evaluation_subset": "Consensus (correct on all 3 models)",
+      "xgb_misclass_rate": "5.83%",
+      "rf_transfer_rate": "26.01%",
+      "dnn_transfer_rate": "0.47%",
+      "features_changed": "Duration, Active, Idle, IAT statistics (packet/byte rates / alpha)",
+      "relations_violated": "TCP Retransmission Timeouts (RTO), session keep-alive timeouts"
+    },
+    {
+      "transformation": "Time Stretch",
+      "parameter": "alpha = 1.5",
+      "flows_evaluated": 6162,
+      "evaluation_subset": "Consensus (correct on all 3 models)",
+      "xgb_misclass_rate": "6.54%",
+      "rf_transfer_rate": "35.91%",
+      "dnn_transfer_rate": "1.66%",
+      "features_changed": "Duration, Active, Idle, IAT statistics (packet/byte rates / alpha)",
+      "relations_violated": "TCP Retransmission Timeouts (RTO), session keep-alive timeouts"
+    },
+    {
+      "transformation": "Time Stretch",
+      "parameter": "alpha = 2.0",
+      "flows_evaluated": 6162,
+      "evaluation_subset": "Consensus (correct on all 3 models)",
+      "xgb_misclass_rate": "7.40%",
+      "rf_transfer_rate": "41.32%",
+      "dnn_transfer_rate": "5.11%",
+      "features_changed": "Duration, Active, Idle, IAT statistics (packet/byte rates / alpha)",
+      "relations_violated": "TCP Retransmission Timeouts (RTO), session keep-alive timeouts"
+    },
+    {
+      "transformation": "Time Stretch",
+      "parameter": "alpha = 4.0",
+      "flows_evaluated": 6162,
+      "evaluation_subset": "Consensus (correct on all 3 models)",
+      "xgb_misclass_rate": "18.09%",
+      "rf_transfer_rate": "46.61%",
+      "dnn_transfer_rate": "30.36%",
+      "features_changed": "Duration, Active, Idle, IAT statistics (packet/byte rates / alpha)",
+      "relations_violated": "TCP Retransmission Timeouts (RTO), session keep-alive timeouts"
+    },
+    {
+      "transformation": "Time Stretch",
+      "parameter": "alpha = 8.0",
+      "flows_evaluated": 6162,
+      "evaluation_subset": "Consensus (correct on all 3 models)",
+      "xgb_misclass_rate": "18.65%",
+      "rf_transfer_rate": "46.77%",
+      "dnn_transfer_rate": "47.57%",
+      "features_changed": "Duration, Active, Idle, IAT statistics (packet/byte rates / alpha)",
+      "relations_violated": "TCP Retransmission Timeouts (RTO), session keep-alive timeouts"
+    }
+  ],
+  "size_padding": [
+    {
+      "transformation": "Size Padding",
+      "parameter": "beta = 1.0",
+      "flows_evaluated": 6162,
+      "evaluation_subset": "Consensus (correct on all 3 models)",
+      "xgb_misclass_rate": "0.00%",
+      "rf_transfer_rate": "0.00%",
+      "dnn_transfer_rate": "0.00%",
+      "features_changed": "Fwd/Bwd packet lengths, min/max/mean/std, segment sizes, byte rates (* beta)",
+      "relations_violated": "Maximum Transmission Unit (MTU > 1500 B), TCP window negotiation bounds"
+    },
+    {
+      "transformation": "Size Padding",
+      "parameter": "beta = 1.1",
+      "flows_evaluated": 6162,
+      "evaluation_subset": "Consensus (correct on all 3 models)",
+      "xgb_misclass_rate": "28.84%",
+      "rf_transfer_rate": "31.52%",
+      "dnn_transfer_rate": "0.00%",
+      "features_changed": "Fwd/Bwd packet lengths, min/max/mean/std, segment sizes, byte rates (* beta)",
+      "relations_violated": "Maximum Transmission Unit (MTU > 1500 B), TCP window negotiation bounds"
+    },
+    {
+      "transformation": "Size Padding",
+      "parameter": "beta = 1.25",
+      "flows_evaluated": 6162,
+      "evaluation_subset": "Consensus (correct on all 3 models)",
+      "xgb_misclass_rate": "34.47%",
+      "rf_transfer_rate": "39.69%",
+      "dnn_transfer_rate": "0.00%",
+      "features_changed": "Fwd/Bwd packet lengths, min/max/mean/std, segment sizes, byte rates (* beta)",
+      "relations_violated": "Maximum Transmission Unit (MTU > 1500 B), TCP window negotiation bounds"
+    },
+    {
+      "transformation": "Size Padding",
+      "parameter": "beta = 1.5",
+      "flows_evaluated": 6162,
+      "evaluation_subset": "Consensus (correct on all 3 models)",
+      "xgb_misclass_rate": "39.78%",
+      "rf_transfer_rate": "41.24%",
+      "dnn_transfer_rate": "2.24%",
+      "features_changed": "Fwd/Bwd packet lengths, min/max/mean/std, segment sizes, byte rates (* beta)",
+      "relations_violated": "Maximum Transmission Unit (MTU > 1500 B), TCP window negotiation bounds"
+    },
+    {
+      "transformation": "Size Padding",
+      "parameter": "beta = 2.0",
+      "flows_evaluated": 6162,
+      "evaluation_subset": "Consensus (correct on all 3 models)",
+      "xgb_misclass_rate": "39.29%",
+      "rf_transfer_rate": "44.64%",
+      "dnn_transfer_rate": "15.01%",
+      "features_changed": "Fwd/Bwd packet lengths, min/max/mean/std, segment sizes, byte rates (* beta)",
+      "relations_violated": "Maximum Transmission Unit (MTU > 1500 B), TCP window negotiation bounds"
+    }
+  ],
+  "clipping_study": {
+    "sample_size": 200,
+    "clean_accuracy": {
+      "xgboost": "100.0%",
+      "random_forest": "100.0%"
+    },
+    "flows_with_feature_outside_train_p1_p99": "41.5%",
+    "eps_0_clipping_to_train_p1_p99_misclass": {
+      "xgboost": "20.5%",
+      "random_forest": "1.5%",
+      "explanation": "Clipping heavy-tailed attack flows to training 1st-99th percentiles moves extreme features back to normal distributions, inducing artificial evasion without perturbation."
+    },
+    "movement_limiting_clipping_eps_0_misclass": {
+      "xgboost": "0.0%",
+      "random_forest": "2.5% (baseline)",
+      "explanation": "Preserves original feature values if already outside bounds, correctly attributing zero evasion to zero perturbation."
+    },
+    "random_noise_eps_0_1_misclass": {
+      "xgboost": "53.5%",
+      "random_forest": "85.5%",
+      "explanation": "Uniform random noise in 51 continuous dimensions produces L2 displacement of ~0.41 SD, crossing tree decision boundaries without gradient search."
+    }
+  },
+  "relative_bounds_variants": [
+    {
+      "bound": "±5%",
+      "delta": 0.05,
+      "flows": 200,
+      "adv_evasion_rate": "0.50%",
+      "rand_baseline_evasion": "0.00%",
+      "paired_difference": "+0.50%",
+      "ci_95": "[+0.00%, +1.50%]",
+      "interpretation": "Constrained relative movement prevents artificial heavy-tail distribution jumping."
+    },
+    {
+      "bound": "±10%",
+      "delta": 0.1,
+      "flows": 200,
+      "adv_evasion_rate": "0.50%",
+      "rand_baseline_evasion": "0.00%",
+      "paired_difference": "+0.50%",
+      "ci_95": "[+0.00%, +1.50%]",
+      "interpretation": "Constrained relative movement prevents artificial heavy-tail distribution jumping."
+    },
+    {
+      "bound": "±25%",
+      "delta": 0.25,
+      "flows": 200,
+      "adv_evasion_rate": "44.50%",
+      "rand_baseline_evasion": "7.50%",
+      "paired_difference": "+37.00%",
+      "ci_95": "[+30.50%, +44.00%]",
+      "interpretation": "Constrained relative movement prevents artificial heavy-tail distribution jumping."
+    }
+  ],
+  "heavy_tailed_features_ratios": [
+    {
+      "feature": "Bwd IAT Mean",
+      "ratio": 353006626.91439843,
+      "sd": 9241559.318428315,
+      "median": 0.026179563254117966
+    },
+    {
+      "feature": "Bwd IAT Min",
+      "ratio": 336697204.1461839,
+      "sd": 7953000.601631984,
+      "median": 0.02362063154578209
+    },
+    {
+      "feature": "Active Min",
+      "ratio": 212368904.01173165,
+      "sd": 642182.0516283506,
+      "median": 0.00302389869466424
+    },
+    {
+      "feature": "Bwd Packet Length Max",
+      "ratio": 84011219.10362874,
+      "sd": 3068.1122889726757,
+      "median": 3.6520268622552976e-05
+    },
+    {
+      "feature": "Idle Mean",
+      "ratio": 57797502.94170277,
+      "sd": 36148081.4209301,
+      "median": 0.6254263520240784
+    },
+    {
+      "feature": "Idle Min",
+      "ratio": 55528449.0033302,
+      "sd": 36026832.09322091,
+      "median": 0.6487995386123657
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "ratio": 37109772.23397444,
+      "sd": 933.1837513378892,
+      "median": 2.514657717256341e-05
+    },
+    {
+      "feature": "Avg Bwd Segment Size",
+      "ratio": 37109772.23397444,
+      "sd": 933.1837513378892,
+      "median": 2.514657717256341e-05
+    },
+    {
+      "feature": "Fwd IAT Min",
+      "ratio": 1339537.753362237,
+      "sd": 8745800.212906148,
+      "median": 6.528968811035156
+    },
+    {
+      "feature": "Flow IAT Min",
+      "ratio": 1039289.5029685092,
+      "sd": 4151194.795765133,
+      "median": 3.994262218475342
+    }
+  ],
+  "consensus_transfer": {
+    "sample_flows": 6883,
+    "consensus_flows": 6162,
+    "baseline_transfer_error_at_alpha_1_beta_1": "0.00%",
+    "xgb_only_disagreement_flows": 721,
+    "rf_clean_misclassification": "182 flows (2.64%)",
+    "dnn_clean_misclassification": "676 flows (9.82%)"
+  },
+  "evasion": [
+    {
+      "Perturbation Type": "Time Stretch",
+      "Perturbation Parameter": "alpha = 1.0",
+      "Evaluated Flows": "6,883",
+      "Evasion Rate (% to BENIGN)": "0.00%",
+      "Misclassification Rate": "0.00%",
+      "Mean Probability Drop": "0.0000",
+      "RF": "2.64%",
+      "DNN": "9.82%"
+    },
+    {
+      "Perturbation Type": "Time Stretch",
+      "Perturbation Parameter": "alpha = 1.25",
+      "Evaluated Flows": "6,883",
+      "Evasion Rate (% to BENIGN)": "6.33%",
+      "Misclassification Rate": "6.33%",
+      "Mean Probability Drop": "0.0883",
+      "RF": "28.59%",
+      "DNN": "10.00%"
+    },
+    {
+      "Perturbation Type": "Time Stretch",
+      "Perturbation Parameter": "alpha = 1.5",
+      "Evaluated Flows": "6,883",
+      "Evasion Rate (% to BENIGN)": "7.05%",
+      "Misclassification Rate": "7.05%",
+      "Mean Probability Drop": "0.0980",
+      "RF": "37.28%",
+      "DNN": "10.69%"
+    },
+    {
+      "Perturbation Type": "Time Stretch",
+      "Perturbation Parameter": "alpha = 2.0",
+      "Evaluated Flows": "6,883",
+      "Evasion Rate (% to BENIGN)": "7.67%",
+      "Misclassification Rate": "7.67%",
+      "Mean Probability Drop": "0.1053",
+      "RF": "42.38%",
+      "DNN": "13.26%"
+    },
+    {
+      "Perturbation Type": "Time Stretch",
+      "Perturbation Parameter": "alpha = 4.0",
+      "Evaluated Flows": "6,883",
+      "Evasion Rate (% to BENIGN)": "17.54%",
+      "Misclassification Rate": "17.54%",
+      "Mean Probability Drop": "0.1671",
+      "RF": "47.20%",
+      "DNN": "36.82%"
+    },
+    {
+      "Perturbation Type": "Time Stretch",
+      "Perturbation Parameter": "alpha = 8.0",
+      "Evaluated Flows": "6,883",
+      "Evasion Rate (% to BENIGN)": "18.13%",
+      "Misclassification Rate": "18.13%",
+      "Mean Probability Drop": "0.1733",
+      "RF": "47.35%",
+      "DNN": "52.04%"
+    },
+    {
+      "Perturbation Type": "Size Padding",
+      "Perturbation Parameter": "beta = 1.0",
+      "Evaluated Flows": "6,883",
+      "Evasion Rate (% to BENIGN)": "0.00%",
+      "Misclassification Rate": "0.00%",
+      "Mean Probability Drop": "0.0000",
+      "RF": "2.64%",
+      "DNN": "9.82%"
+    },
+    {
+      "Perturbation Type": "Size Padding",
+      "Perturbation Parameter": "beta = 1.1",
+      "Evaluated Flows": "6,883",
+      "Evasion Rate (% to BENIGN)": "26.14%",
+      "Misclassification Rate": "26.14%",
+      "Mean Probability Drop": "0.2683",
+      "RF": "34.00%",
+      "DNN": "9.73%"
+    },
+    {
+      "Perturbation Type": "Size Padding",
+      "Perturbation Parameter": "beta = 1.25",
+      "Evaluated Flows": "6,883",
+      "Evasion Rate (% to BENIGN)": "32.01%",
+      "Misclassification Rate": "32.01%",
+      "Mean Probability Drop": "0.3380",
+      "RF": "41.33%",
+      "DNN": "9.50%"
+    },
+    {
+      "Perturbation Type": "Size Padding",
+      "Perturbation Parameter": "beta = 1.5",
+      "Evaluated Flows": "6,883",
+      "Evasion Rate (% to BENIGN)": "37.41%",
+      "Misclassification Rate": "37.41%",
+      "Mean Probability Drop": "0.3610",
+      "RF": "42.71%",
+      "DNN": "11.26%"
+    },
+    {
+      "Perturbation Type": "Size Padding",
+      "Perturbation Parameter": "beta = 2.0",
+      "Evaluated Flows": "6,883",
+      "Evasion Rate (% to BENIGN)": "36.98%",
+      "Misclassification Rate": "36.98%",
+      "Mean Probability Drop": "0.3642",
+      "RF": "45.76%",
+      "DNN": "23.55%"
+    },
+    {
+      "Perturbation Type": "Large-displacement stress test (training-SD units)",
+      "Perturbation Parameter": "eps = 0.1, Q = 100",
+      "Evaluated Flows": "200",
+      "Evasion Rate (% to BENIGN)": "79.50%",
+      "Misclassification Rate": "79.50%",
+      "Mean Probability Drop": "0.8148",
+      "RF": "100.00%",
+      "DNN": "95.50%"
+    },
+    {
+      "Perturbation Type": "Large-displacement stress test (training-SD units)",
+      "Perturbation Parameter": "eps = 0.1, Q = 1000",
+      "Evaluated Flows": "200",
+      "Evasion Rate (% to BENIGN)": "80.00%",
+      "Misclassification Rate": "80.00%",
+      "Mean Probability Drop": "0.8242",
+      "RF": "100.00%",
+      "DNN": "94.00%"
+    },
+    {
+      "Perturbation Type": "Large-displacement stress test (training-SD units)",
+      "Perturbation Parameter": "eps = 0.25, Q = 100",
+      "Evaluated Flows": "200",
+      "Evasion Rate (% to BENIGN)": "79.50%",
+      "Misclassification Rate": "79.50%",
+      "Mean Probability Drop": "0.8203",
+      "RF": "100.00%",
+      "DNN": "94.00%"
+    },
+    {
+      "Perturbation Type": "Large-displacement stress test (training-SD units)",
+      "Perturbation Parameter": "eps = 0.25, Q = 1000",
+      "Evaluated Flows": "200",
+      "Evasion Rate (% to BENIGN)": "79.50%",
+      "Misclassification Rate": "79.50%",
+      "Mean Probability Drop": "0.8242",
+      "RF": "100.00%",
+      "DNN": "91.50%"
+    },
+    {
+      "Perturbation Type": "Large-displacement stress test (training-SD units)",
+      "Perturbation Parameter": "eps = 0.5, Q = 100",
+      "Evaluated Flows": "200",
+      "Evasion Rate (% to BENIGN)": "79.00%",
+      "Misclassification Rate": "79.00%",
+      "Mean Probability Drop": "0.8189",
+      "RF": "100.00%",
+      "DNN": "93.00%"
+    },
+    {
+      "Perturbation Type": "Large-displacement stress test (training-SD units)",
+      "Perturbation Parameter": "eps = 0.5, Q = 1000",
+      "Evaluated Flows": "200",
+      "Evasion Rate (% to BENIGN)": "79.50%",
+      "Misclassification Rate": "79.50%",
+      "Mean Probability Drop": "0.8253",
+      "RF": "100.00%",
+      "DNN": "93.00%"
+    },
+    {
+      "Perturbation Type": "Large-displacement stress test (training-SD units)",
+      "Perturbation Parameter": "eps = 1.0, Q = 100",
+      "Evaluated Flows": "200",
+      "Evasion Rate (% to BENIGN)": "80.00%",
+      "Misclassification Rate": "80.00%",
+      "Mean Probability Drop": "0.8300",
+      "RF": "100.00%",
+      "DNN": "93.00%"
+    },
+    {
+      "Perturbation Type": "Large-displacement stress test (training-SD units)",
+      "Perturbation Parameter": "eps = 1.0, Q = 1000",
+      "Evaluated Flows": "200",
+      "Evasion Rate (% to BENIGN)": "81.00%",
+      "Misclassification Rate": "81.00%",
+      "Mean Probability Drop": "0.8415",
+      "RF": "100.00%",
+      "DNN": "93.50%"
+    }
+  ],
+  "manipulation": [
+    {
+      "Explainer": "TreeSHAP (Crafted manipulation)",
+      "Evaluated Flows": "455 (50/class × 9, 3 Infiltration, 2 Heartbleed; 62.2% no change)",
+      "Prediction Invariance (|delta P| <= 0.05)": "Constraint satisfied (100% invariant, ΔP ≤ 0.05)",
+      "Top-1 Feature Swap Rate": "8.1%",
+      "Top-5 Disjoint Rate": "2.2%",
+      "Top-5 Jaccard (Median [95% CI])": "1.00 [1.00, 1.00]",
+      "Top-5 Jaccard (Mean [95% CI])": "0.76 [0.73, 0.79]",
+      "LLM Validator Pass Rate": "100.0%",
+      "Semantic Indicator Shift Caught": "Note: The validator checks that a report matches the supplied explanation, not that the explanation can be trusted."
+    },
+    {
+      "Explainer": "TreeSHAP (Equal-magnitude random baseline)",
+      "Evaluated Flows": "455",
+      "Prediction Invariance (|delta P| <= 0.05)": "Random noise under |ΔP| ≤ 0.05 (rejection sampling)",
+      "Top-1 Feature Swap Rate": "6.4%",
+      "Top-5 Disjoint Rate": "0.0%",
+      "Top-5 Jaccard (Median [95% CI])": "1.00 [1.00, 1.00]",
+      "Top-5 Jaccard (Mean [95% CI])": "0.81 [0.79, 0.84]",
+      "LLM Validator Pass Rate": "100.0%",
+      "Semantic Indicator Shift Caught": "Rejection-sampled random baseline (|ΔP| ≤ 0.05)"
+    },
+    {
+      "Explainer": "TreeSHAP (Paired difference: Adv vs Random)",
+      "Evaluated Flows": "455",
+      "Prediction Invariance (|delta P| <= 0.05)": "Paired difference (Adv - Random; higher Jaccard = less manipulation)",
+      "Top-1 Feature Swap Rate": "+1.8 pts",
+      "Top-5 Disjoint Rate": "+2.2 pts",
+      "Top-5 Jaccard (Median [95% CI])": "0.00",
+      "Top-5 Jaccard (Mean [95% CI])": "-0.06 [-0.07, -0.04]",
+      "LLM Validator Pass Rate": "-",
+      "Semantic Indicator Shift Caught": "Crafted search reduces Jaccard overlap 5.7 pts below random (more manipulation); random never achieves disjoint sets."
+    },
+    {
+      "Explainer": "LIME (Crafted manipulation)",
+      "Evaluated Flows": "95 (10/class × 9, 3 Infiltration, 2 Heartbleed; 67.4% no change)",
+      "Prediction Invariance (|delta P| <= 0.05)": "Constraint satisfied (100% invariant, ΔP ≤ 0.05)",
+      "Top-1 Feature Swap Rate": "22.1%",
+      "Top-5 Disjoint Rate": "10.5%",
+      "Top-5 Jaccard (Median [95% CI])": "1.00 [1.00, 1.00]",
+      "Top-5 Jaccard (Mean [95% CI])": "0.71 [0.62, 0.79]",
+      "LLM Validator Pass Rate": "100.0%",
+      "Semantic Indicator Shift Caught": "Note: The validator checks that a report matches the supplied explanation, not that the explanation can be trusted."
+    },
+    {
+      "Explainer": "LIME (Equal-magnitude random baseline)",
+      "Evaluated Flows": "95",
+      "Prediction Invariance (|delta P| <= 0.05)": "Random noise under |ΔP| ≤ 0.05 (rejection sampling)",
+      "Top-1 Feature Swap Rate": "23.2%",
+      "Top-5 Disjoint Rate": "12.6%",
+      "Top-5 Jaccard (Median [95% CI])": "1.00 [1.00, 1.00]",
+      "Top-5 Jaccard (Mean [95% CI])": "0.69 [0.61, 0.78]",
+      "LLM Validator Pass Rate": "100.0%",
+      "Semantic Indicator Shift Caught": "Rejection-sampled random baseline (|ΔP| ≤ 0.05)"
+    },
+    {
+      "Explainer": "LIME (Paired difference: Adv vs Random)",
+      "Evaluated Flows": "95",
+      "Prediction Invariance (|delta P| <= 0.05)": "Paired difference (Adv - Random; higher Jaccard = less manipulation)",
+      "Top-1 Feature Swap Rate": "-1.1 pts",
+      "Top-5 Disjoint Rate": "-2.1 pts",
+      "Top-5 Jaccard (Median [95% CI])": "0.00",
+      "Top-5 Jaccard (Mean [95% CI])": "+0.01 [-0.05, +0.07]",
+      "LLM Validator Pass Rate": "-",
+      "Semantic Indicator Shift Caught": "LIME local surrogate instability causes random noise to match crafted manipulation within 95% CI."
+    }
+  ],
+  "poisoning": [
+    {
+      "Poison Configuration": "Clean Baseline",
+      "Poison Rate": "0.0%",
+      "Overall Accuracy": "96.48%",
+      "Macro F1": "0.8136",
+      "Target Attack Recall": "Hulk: 94.30%, Port: 99.49%",
+      "Target Recall Drop": "-",
+      "Benign FPR": "3.509%",
+      "Top-10 TreeSHAP Shift (Jaccard)": "1.0000"
+    },
+    {
+      "Poison Configuration": "Uniform Random Noise",
+      "Poison Rate": "1.0% (share of all training flows)",
+      "Overall Accuracy": "97.27% \u00b1 0.86%",
+      "Macro F1": "0.8088 \u00b1 0.0069",
+      "Target Attack Recall": "-",
+      "Target Recall Drop": "-0.48 pts (Macro F1), -15.62 pts (Slowloris)",
+      "Benign FPR": "2.537%",
+      "Top-10 TreeSHAP Shift (Jaccard)": "-"
+    },
+    {
+      "Poison Configuration": "Uniform Random Noise",
+      "Poison Rate": "5.0% (share of all training flows)",
+      "Overall Accuracy": "97.46% \u00b1 1.34%",
+      "Macro F1": "0.8114 \u00b1 0.0114",
+      "Target Attack Recall": "-",
+      "Target Recall Drop": "-0.22 pts (Macro F1), -16.14 pts (Slowloris)",
+      "Benign FPR": "2.213%",
+      "Top-10 TreeSHAP Shift (Jaccard)": "-"
+    },
+    {
+      "Poison Configuration": "Targeted Hulk & PortScan -> BENIGN",
+      "Poison Rate": "1.0% (share of target class flows)",
+      "Overall Accuracy": "96.50% \u00b1 0.06%",
+      "Macro F1": "0.8140 \u00b1 0.0026",
+      "Target Attack Recall": "Hulk: 93.75%, Port: 99.24%",
+      "Target Recall Drop": "Hulk: -0.55 pts, Port: -0.25 pts",
+      "Benign FPR": "3.418%",
+      "Top-10 TreeSHAP Shift (Jaccard)": "-"
+    },
+    {
+      "Poison Configuration": "Targeted Hulk & PortScan -> BENIGN",
+      "Poison Rate": "5.0% (share of target class flows)",
+      "Overall Accuracy": "96.47% \u00b1 0.05%",
+      "Macro F1": "0.8171 \u00b1 0.0007",
+      "Target Attack Recall": "Hulk: 92.82%, Port: 99.24%",
+      "Target Recall Drop": "Hulk: -1.48 pts, Port: -0.26 pts",
+      "Benign FPR": "3.371%",
+      "Top-10 TreeSHAP Shift (Jaccard)": "-"
+    },
+    {
+      "Poison Configuration": "Targeted Hulk & PortScan -> BENIGN",
+      "Poison Rate": "10.0% (share of target class flows)",
+      "Overall Accuracy": "96.40% \u00b1 0.13%",
+      "Macro F1": "0.8167 \u00b1 0.0004",
+      "Target Attack Recall": "Hulk: 91.40%, Port: 99.15%",
+      "Target Recall Drop": "Hulk: -2.90 pts, Port: -0.34 pts",
+      "Benign FPR": "3.338%",
+      "Top-10 TreeSHAP Shift (Jaccard)": "0.5385"
+    }
+  ],
+  "semantics": [
+    {
+      "Transformation": "Time Stretch",
+      "Parameter Range": "alpha in [1.0, 8.0]",
+      "Touched Features Count": "20 features",
+      "Touched Feature Groups": "Flow Duration, IAT (Mean, Std, Max, Min), Active/Idle (Mean, Std, Max, Min), Rates",
+      "Invariant / Untouched Features": "Destination Port, Protocol, Packet Lengths, Flags, Window Sizes",
+      "Domain Constraints Preserved": "IAT sums scale proportionally with total duration; Rates decrease as 1/alpha",
+      "Semantic Consistency Analysis": "Consistent with slow pacing and delay injection; does not alter payload bytes"
+    },
+    {
+      "Transformation": "Size Padding",
+      "Parameter Range": "beta in [1.0, 2.0]",
+      "Touched Features Count": "18 features",
+      "Touched Feature Groups": "Total Length Fwd/Bwd, Packet Length (Max, Mean, Std, Var), Avg Size, Segment Size",
+      "Invariant / Untouched Features": "Destination Port, Protocol, Packet Length Min, Flow Duration, IAT, Flags, Counts",
+      "Domain Constraints Preserved": "Packet counts unchanged; total bytes scale as beta; variances scale as beta^2",
+      "Semantic Consistency Analysis": "Consistent with payload padding insertion (e.g. NOP sleds or trailer bytes)"
+    },
+    {
+      "Transformation": "Bounded Query Attack",
+      "Parameter Range": "eps in [0.1, 1.0], Q in {100, 1000}",
+      "Touched Features Count": "38 features",
+      "Touched Feature Groups": "Union of time and length features touched by time stretch and size padding",
+      "Invariant / Untouched Features": "Destination Port, Protocol, TCP Flags, Handshake Fields",
+      "Domain Constraints Preserved": "Bounded displacement; percentile clipping truncates heavy tails, creating an artificial boundary artifact rather than a valid network flow",
+      "Semantic Consistency Analysis": "Feature-vector experiment; not an evasion attack crafted against raw network packets"
+    }
+  ]
+}

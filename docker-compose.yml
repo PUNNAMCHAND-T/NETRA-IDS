@@ -1,0 +1,67 @@
+# UNTESTED: Docker engine not installed on host workstation (Rule H2)
+version: "3.8"
+
+networks:
+  netra-internal:
+    driver: bridge
+    internal: false
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    image: netra-ids-api:1.0.0
+    container_name: netra-ids-api
+    restart: unless-stopped
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=128m
+    environment:
+      - NETRA_ENV=production
+      - NETRA_PORT=8000
+      - NETRA_ADMIN_KEY_HASH=${NETRA_ADMIN_KEY_HASH}
+      - NETRA_VIEWER_KEY_HASH=${NETRA_VIEWER_KEY_HASH}
+    volumes:
+      # Mount model artifacts read-only for startup cryptographic integrity verification
+      - ./artifacts:/app/artifacts:ro
+    networks:
+      - netra-internal
+    expose:
+      - "8000"
+    deploy:
+      resources:
+        limits:
+          memory: 3G
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.web
+    image: netra-ids-web:1.0.0
+    container_name: netra-ids-web
+    restart: unless-stopped
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+      - /var/cache/nginx:rw,noexec,nosuid,size=64m
+      - /var/run:rw,noexec,nosuid,size=16m
+    ports:
+      # Published on 127.0.0.1 loopback only to prevent unauthenticated remote network exposure
+      - "127.0.0.1:3000:8080"
+    networks:
+      - netra-internal
+    depends_on:
+      - api
+    deploy:
+      resources:
+        limits:
+          memory: 512M

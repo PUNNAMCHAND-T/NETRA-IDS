@@ -1,0 +1,314 @@
+{
+  "Destination Port": {
+    "description": "Target transport-layer port number identifying the destination service.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Protocol": {
+    "description": "IP transport protocol number (6=TCP, 17=UDP).",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Flow Duration": {
+    "description": "Total elapsed duration of the bidirectional network flow in microseconds.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Total Fwd Packets": {
+    "description": "Total count of packets transmitted from source to destination.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Total Backward Packets": {
+    "description": "Total count of response packets transmitted from destination to source.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Total Length of Fwd Packets": {
+    "description": "Total size of packets in forward direction (payload bytes; empirical tests confirm headers are excluded).",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Total Length of Bwd Packets": {
+    "description": "Total size of packets in backward direction (payload bytes; empirical tests confirm headers are excluded).",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd Packet Length Max": {
+    "description": "Maximum size in bytes observed among all forward-travelling packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd Packet Length Min": {
+    "description": "Minimum size in bytes observed among all forward-travelling packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd Packet Length Mean": {
+    "description": "Mean packet size in bytes across all forward-travelling packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd Packet Length Std": {
+    "description": "Standard deviation of forward packet sizes in bytes.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd Packet Length Max": {
+    "description": "Maximum size in bytes observed among all backward response packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd Packet Length Min": {
+    "description": "Minimum size in bytes observed among all backward response packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd Packet Length Mean": {
+    "description": "Mean packet size in bytes across all backward response packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd Packet Length Std": {
+    "description": "Standard deviation of backward packet sizes in bytes.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Flow Bytes/s": {
+    "description": "Flow byte transmission throughput rate measured in bytes per second.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Flow Packets/s": {
+    "description": "Flow packet transmission rate measured in packets per second.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Flow IAT Mean": {
+    "description": "Mean inter-arrival time in microseconds between consecutive packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Flow IAT Std": {
+    "description": "Standard deviation of inter-arrival times across the entire flow.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Flow IAT Max": {
+    "description": "Maximum inter-arrival time in microseconds between consecutive packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Flow IAT Min": {
+    "description": "Minimum inter-arrival time in microseconds between consecutive packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd IAT Total": {
+    "description": "Total elapsed time in microseconds between first and last forward packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd IAT Mean": {
+    "description": "Mean inter-arrival time in microseconds between forward packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd IAT Std": {
+    "description": "Standard deviation of forward inter-arrival times in microseconds.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd IAT Max": {
+    "description": "Maximum inter-arrival time in microseconds between forward packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd IAT Min": {
+    "description": "Minimum inter-arrival time in microseconds between forward packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd IAT Total": {
+    "description": "Total elapsed time in microseconds between backward packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd IAT Mean": {
+    "description": "Mean inter-arrival time in microseconds between backward packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd IAT Std": {
+    "description": "Standard deviation of backward inter-arrival times in microseconds.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd IAT Max": {
+    "description": "Maximum inter-arrival time in microseconds between backward packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd IAT Min": {
+    "description": "Minimum inter-arrival time between consecutive backward packets in \u03bcs.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd PSH Flags": {
+    "description": "Number of times the PSH (Push) flag was set in forward client packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd PSH Flags": {
+    "description": "Number of times the PSH (Push) flag was set in backward server packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd URG Flags": {
+    "description": "Number of times the URG (Urgent) flag was set in forward client packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd URG Flags": {
+    "description": "Number of times the URG (Urgent) flag was set in backward server packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd Header Length": {
+    "description": "Total bytes dedicated to headers in forward-travelling packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd Header Length": {
+    "description": "Total bytes dedicated to headers in backward-travelling packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd Packets/s": {
+    "description": "Rate of client packet transmission in forward direction per second.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd Packets/s": {
+    "description": "Rate of server packet transmission in backward direction per second.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Min Packet Length": {
+    "description": "Smallest packet size in bytes observed across the bidirectional flow.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Max Packet Length": {
+    "description": "Largest packet size in bytes observed across the bidirectional flow.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Packet Length Mean": {
+    "description": "Mean size of all packets across both forward and backward directions.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Packet Length Std": {
+    "description": "Standard deviation of packet lengths across both directions in bytes.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Packet Length Variance": {
+    "description": "Variance of packet lengths across both directions.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "FIN Flag Count": {
+    "description": "Total count of packets with FIN (Finish) connection termination flag set.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "SYN Flag Count": {
+    "description": "Total count of packets with SYN connection handshake flag set.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "RST Flag Count": {
+    "description": "Total count of packets with RST (Reset) connection abort flag set.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "PSH Flag Count": {
+    "description": "Total count of packets with PSH (Push) data delivery flag set.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "ACK Flag Count": {
+    "description": "Total count of packets with ACK (Acknowledge) flag set.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "URG Flag Count": {
+    "description": "Total count of packets with URG (Urgent pointer) flag set.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "CWE Flag Count": {
+    "description": "Total count of packets with CWE (Congestion Window Reduced) flag set.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "ECE Flag Count": {
+    "description": "Total count of packets with ECE (ECN-Echo) congestion notification flag.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Down/Up Ratio": {
+    "description": "Ratio of backward (download) packets to forward (upload) packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Average Packet Size": {
+    "description": "Average packet size across the entire bidirectional conversation in bytes.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Avg Fwd Segment Size": {
+    "description": "Average segment size in bytes for client forward-travelling packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Avg Bwd Segment Size": {
+    "description": "Average segment size in bytes for server backward-travelling packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd Avg Bytes/Bulk": {
+    "description": "Average number of bytes transmitted per bulk forward data segment.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd Avg Packets/Bulk": {
+    "description": "Average count of packets transmitted per bulk forward data segment.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Fwd Avg Bulk Rate": {
+    "description": "Average throughput rate during forward bulk data transmission sequences.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd Avg Bytes/Bulk": {
+    "description": "Average number of bytes returned per bulk backward data segment.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd Avg Packets/Bulk": {
+    "description": "Average count of packets returned per bulk backward data segment.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Bwd Avg Bulk Rate": {
+    "description": "Average throughput rate during backward bulk data transmission sequences.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Subflow Fwd Packets": {
+    "description": "Average packet count in forward subflows within the conversation.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Subflow Fwd Bytes": {
+    "description": "Average byte volume in forward subflows within the conversation.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Subflow Bwd Packets": {
+    "description": "Average packet count in backward subflows within the conversation.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Subflow Bwd Bytes": {
+    "description": "Average byte volume in backward subflows within the conversation.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Init_Win_bytes_forward": {
+    "description": "Initial TCP receive window in forward SYN handshake packet in bytes.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Init_Win_bytes_backward": {
+    "description": "Initial TCP receive window in backward SYN-ACK handshake packet in bytes.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "act_data_pkt_fwd": {
+    "description": "Count of forward packets carrying at least 1 byte of application payload.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "min_seg_size_forward": {
+    "description": "Minimum segment size observed in forward packets in bytes.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Active Mean": {
+    "description": "Mean duration in microseconds the flow was active transmitting packets.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Active Std": {
+    "description": "Standard deviation of flow active transmission periods in microseconds.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Active Max": {
+    "description": "Maximum recorded continuous active transmission period in microseconds.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Active Min": {
+    "description": "Minimum recorded continuous active transmission period in microseconds.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Idle Mean": {
+    "description": "Mean duration in microseconds the connection remained idle between bursts.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Idle Std": {
+    "description": "Standard deviation of connection idle periods in microseconds.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Idle Max": {
+    "description": "Maximum recorded idle period in microseconds with no packet transmission.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  },
+  "Idle Min": {
+    "description": "Minimum recorded idle period in microseconds with no packet transmission.",
+    "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html"
+  }
+}

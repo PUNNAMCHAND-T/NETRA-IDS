@@ -1,0 +1,326 @@
+{
+  "BENIGN": [
+    {
+      "feature": "Init_Win_bytes_forward",
+      "importance": 0.1689,
+      "description": "Initial TCP receive window in forward SYN handshake packet in bytes."
+    },
+    {
+      "feature": "Destination Port",
+      "importance": 0.0993,
+      "description": "Target transport-layer port number identifying the destination service."
+    },
+    {
+      "feature": "Init_Win_bytes_backward",
+      "importance": 0.09,
+      "description": "Initial TCP receive window in backward SYN-ACK handshake packet in bytes."
+    },
+    {
+      "feature": "Bwd Header Length",
+      "importance": 0.076,
+      "description": "Total bytes dedicated to headers in backward-travelling packets."
+    },
+    {
+      "feature": "Bwd Packet Length Std",
+      "importance": 0.0646,
+      "description": "Standard deviation of backward packet sizes in bytes."
+    }
+  ],
+  "DDoS": [
+    {
+      "feature": "Fwd Packet Length Max",
+      "importance": 0.2814,
+      "description": "Maximum size in bytes observed among all forward-travelling packets."
+    },
+    {
+      "feature": "Total Length of Fwd Packets",
+      "importance": 0.1487,
+      "description": "Total size of packets in forward direction (CICFlowMeter sums total IP packet bytes, including headers and payload)."
+    },
+    {
+      "feature": "Total Length of Bwd Packets",
+      "importance": 0.115,
+      "description": "Total size of packets in backward direction (CICFlowMeter sums total IP packet bytes, including headers and payload)."
+    },
+    {
+      "feature": "min_seg_size_forward",
+      "importance": 0.1018,
+      "description": "Minimum segment size observed in forward packets in bytes."
+    },
+    {
+      "feature": "Total Backward Packets",
+      "importance": 0.0837,
+      "description": "Total count of response packets transmitted from destination to source."
+    }
+  ],
+  "DoS GoldenEye": [
+    {
+      "feature": "Total Length of Bwd Packets",
+      "importance": 0.1537,
+      "description": "Total size of packets in backward direction (CICFlowMeter sums total IP packet bytes, including headers and payload)."
+    },
+    {
+      "feature": "Bwd IAT Std",
+      "importance": 0.1303,
+      "description": "Standard deviation of backward inter-arrival times in microseconds."
+    },
+    {
+      "feature": "min_seg_size_forward",
+      "importance": 0.1085,
+      "description": "Minimum segment size observed in forward packets in bytes."
+    },
+    {
+      "feature": "Total Backward Packets",
+      "importance": 0.0691,
+      "description": "Total count of response packets transmitted from destination to source."
+    },
+    {
+      "feature": "Fwd IAT Mean",
+      "importance": 0.0524,
+      "description": "Mean inter-arrival time in microseconds between forward packets."
+    }
+  ],
+  "DoS Hulk": [
+    {
+      "feature": "FIN Flag Count",
+      "importance": 0.1254,
+      "description": "Total count of packets with FIN (Finish) connection termination flag set."
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "importance": 0.1093,
+      "description": "Mean packet size in bytes across all backward response packets."
+    },
+    {
+      "feature": "Total Length of Bwd Packets",
+      "importance": 0.1063,
+      "description": "Total size of packets in backward direction (CICFlowMeter sums total IP packet bytes, including headers and payload)."
+    },
+    {
+      "feature": "Init_Win_bytes_backward",
+      "importance": 0.0892,
+      "description": "Initial TCP receive window in backward SYN-ACK handshake packet in bytes."
+    },
+    {
+      "feature": "Average Packet Size",
+      "importance": 0.088,
+      "description": "Average packet size across the entire bidirectional conversation in bytes."
+    }
+  ],
+  "DoS Slowhttptest": [
+    {
+      "feature": "Flow IAT Mean",
+      "importance": 0.258,
+      "description": "Mean inter-arrival time in microseconds between consecutive packets."
+    },
+    {
+      "feature": "Active Min",
+      "importance": 0.1014,
+      "description": "Minimum recorded continuous active transmission period in microseconds."
+    },
+    {
+      "feature": "Fwd IAT Min",
+      "importance": 0.0805,
+      "description": "Minimum inter-arrival time in microseconds between forward packets."
+    },
+    {
+      "feature": "min_seg_size_forward",
+      "importance": 0.0734,
+      "description": "Minimum segment size observed in forward packets in bytes."
+    },
+    {
+      "feature": "Bwd IAT Std",
+      "importance": 0.0419,
+      "description": "Standard deviation of backward inter-arrival times in microseconds."
+    }
+  ],
+  "DoS slowloris": [
+    {
+      "feature": "Flow IAT Min",
+      "importance": 0.2018,
+      "description": "Minimum inter-arrival time in microseconds between consecutive packets."
+    },
+    {
+      "feature": "Bwd IAT Mean",
+      "importance": 0.158,
+      "description": "Mean inter-arrival time in microseconds between backward packets."
+    },
+    {
+      "feature": "Fwd Header Length",
+      "importance": 0.1154,
+      "description": "Total bytes dedicated to headers in forward-travelling packets."
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "importance": 0.1021,
+      "description": "Mean packet size in bytes across all backward response packets."
+    },
+    {
+      "feature": "Active Std",
+      "importance": 0.0334,
+      "description": "Standard deviation of flow active transmission periods in microseconds."
+    }
+  ],
+  "FTP-Patator": [
+    {
+      "feature": "Destination Port",
+      "importance": 0.9258,
+      "description": "Target transport-layer port number identifying the destination service."
+    },
+    {
+      "feature": "Fwd Packet Length Max",
+      "importance": 0.0157,
+      "description": "Maximum size in bytes observed among all forward-travelling packets."
+    },
+    {
+      "feature": "Fwd Packet Length Mean",
+      "importance": 0.0105,
+      "description": "Mean packet size in bytes across all forward-travelling packets."
+    },
+    {
+      "feature": "min_seg_size_forward",
+      "importance": 0.0081,
+      "description": "Minimum segment size observed in forward packets in bytes."
+    },
+    {
+      "feature": "Total Fwd Packets",
+      "importance": 0.0077,
+      "description": "Total count of packets transmitted from source to destination."
+    }
+  ],
+  "Heartbleed": [
+    {
+      "feature": "act_data_pkt_fwd",
+      "importance": 0.4441,
+      "description": "Count of forward packets carrying at least 1 byte of application payload."
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "importance": 0.2976,
+      "description": "Mean packet size in bytes across all backward response packets."
+    },
+    {
+      "feature": "Total Length of Bwd Packets",
+      "importance": 0.0542,
+      "description": "Total size of packets in backward direction (CICFlowMeter sums total IP packet bytes, including headers and payload)."
+    },
+    {
+      "feature": "Fwd IAT Total",
+      "importance": 0.0471,
+      "description": "Total elapsed time in microseconds between first and last forward packets."
+    },
+    {
+      "feature": "Bwd IAT Total",
+      "importance": 0.034,
+      "description": "Total elapsed time in microseconds between backward packets."
+    }
+  ],
+  "Infiltration": [
+    {
+      "feature": "Total Length of Fwd Packets",
+      "importance": 0.4711,
+      "description": "Total size of packets in forward direction (CICFlowMeter sums total IP packet bytes, including headers and payload)."
+    },
+    {
+      "feature": "Destination Port",
+      "importance": 0.1192,
+      "description": "Target transport-layer port number identifying the destination service."
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "importance": 0.0965,
+      "description": "Mean packet size in bytes across all backward response packets."
+    },
+    {
+      "feature": "Average Packet Size",
+      "importance": 0.052,
+      "description": "Average packet size across the entire bidirectional conversation in bytes."
+    },
+    {
+      "feature": "Packet Length Mean",
+      "importance": 0.0401,
+      "description": "Mean size of all packets across both forward and backward directions."
+    }
+  ],
+  "PortScan": [
+    {
+      "feature": "Packet Length Mean",
+      "importance": 0.2726,
+      "description": "Mean size of all packets across both forward and backward directions."
+    },
+    {
+      "feature": "Total Length of Fwd Packets",
+      "importance": 0.2354,
+      "description": "Total size of packets in forward direction (CICFlowMeter sums total IP packet bytes, including headers and payload)."
+    },
+    {
+      "feature": "Bwd Packet Length Min",
+      "importance": 0.078,
+      "description": "Minimum size in bytes observed among all backward response packets."
+    },
+    {
+      "feature": "Packet Length Std",
+      "importance": 0.0741,
+      "description": "Standard deviation of packet lengths across both directions in bytes."
+    },
+    {
+      "feature": "Bwd Packets/s",
+      "importance": 0.0444,
+      "description": "Rate of server packet transmission in backward direction per second."
+    }
+  ],
+  "SSH-Patator": [
+    {
+      "feature": "Destination Port",
+      "importance": 0.8066,
+      "description": "Target transport-layer port number identifying the destination service."
+    },
+    {
+      "feature": "Init_Win_bytes_backward",
+      "importance": 0.1104,
+      "description": "Initial TCP receive window in backward SYN-ACK handshake packet in bytes."
+    },
+    {
+      "feature": "Fwd Packet Length Max",
+      "importance": 0.0352,
+      "description": "Maximum size in bytes observed among all forward-travelling packets."
+    },
+    {
+      "feature": "Fwd IAT Min",
+      "importance": 0.0131,
+      "description": "Minimum inter-arrival time in microseconds between forward packets."
+    },
+    {
+      "feature": "URG Flag Count",
+      "importance": 0.0088,
+      "description": "Total count of packets with URG (Urgent pointer) flag set."
+    }
+  ],
+  "Web Attack": [
+    {
+      "feature": "Init_Win_bytes_backward",
+      "importance": 0.7326,
+      "description": "Initial TCP receive window in backward SYN-ACK handshake packet in bytes."
+    },
+    {
+      "feature": "Fwd IAT Min",
+      "importance": 0.0654,
+      "description": "Minimum inter-arrival time in microseconds between forward packets."
+    },
+    {
+      "feature": "Destination Port",
+      "importance": 0.045,
+      "description": "Target transport-layer port number identifying the destination service."
+    },
+    {
+      "feature": "Flow IAT Min",
+      "importance": 0.0345,
+      "description": "Minimum inter-arrival time in microseconds between consecutive packets."
+    },
+    {
+      "feature": "min_seg_size_forward",
+      "importance": 0.0325,
+      "description": "Minimum segment size observed in forward packets in bytes."
+    }
+  ]
+}

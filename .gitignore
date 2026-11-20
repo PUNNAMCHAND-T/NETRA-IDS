@@ -1,0 +1,139 @@
+# ==========================================
+# NETRA-IDS .gitignore
+# ==========================================
+
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Python Bytecode & Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# --- Distribution & Build ---
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Testing & Code Quality Caches ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# --- Secrets & Environment Variables ---
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+# Exception: allow the example template
+!.env.example
+
+# --- Datasets (Raw and Processed Traffic Data) ---
+# Datasets are benchmark files downloaded via scripts; do NOT commit raw data
+/data/
+/datasets/
+*.csv
+*.tsv
+*.pcap
+*.pcapng
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.arff
+*.gz
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# --- Model Artifacts & Serialized Files ---
+# Model weights and serialized attributions belong in artifacts/ but are gitignored if large
+artifacts/*
+!artifacts/.gitkeep
+!artifacts/manifest.json
+!artifacts/screenshots/
+!artifacts/screenshots/*.png
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.onnx
+*.ubj
+*.bin
+
+# --- Frontend ---
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.next/
+frontend/out/
+frontend/.npm
+frontend/*.log
+
+# --- IDE & OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+* - Copy/
+* - Copy*
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Antigravity Scratch / Logs ---
+.system_generated/
+
+# --- Internal Project Documentation & Agent Logs (Untracked for Public Repository) ---
+docs/
+docs/*
+docs/CLAIMS_LEDGER.md
+docs/CSE_CIC_IDS2018_PLAN.md
+docs/E2E_REPORT.md
+docs/EXPERIMENTS.md
+docs/FINAL_LIVE_VALIDATION_REPORT.md
+docs/FINAL_REPORT.md
+docs/KEY_ROTATION.md
+docs/PROJECT_SPEC.md
+docs/RELEASE_CHECKLIST.md
+docs/SECURITY.md
+docs/TASKS.md
+docs/TASKS_LEDGER.md
+docs/UI_STYLE.md
+
+AGENTS.md
+FINAL_REPORT.md
+PROGRESS.md
+PROGRESS_SUMMARY.md
+START_PROMPT.md

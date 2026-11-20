@@ -1,0 +1,262 @@
+{
+  "metadata": {
+    "title": "NETRA-IDS Master Reports Manifest (Phase 9: Task T9.5)",
+    "timestamp": "2026-11-15T21:30:00+05:30",
+    "total_files": 28,
+    "determinism_guarantee": "All CSV/MD tables are 100% byte-identical across runs."
+  },
+  "files": [
+    {
+      "relative_path": "figures/fig1_shap_summary.png",
+      "filename": "fig1_shap_summary.png",
+      "format": "png",
+      "byte_size": 85747,
+      "sha256": "6281cb8fca862e1cb6ecf49148071b867713f1273bf2e81cc869a4226b3c67d4",
+      "description": "Figure 1: Top 15 SHAP global feature importance bar plot",
+      "source_artifact": "artifacts/cic_ids2017/explanations/shap_xgb_multiclass.npz"
+    },
+    {
+      "relative_path": "figures/fig1_shap_summary.svg",
+      "filename": "fig1_shap_summary.svg",
+      "format": "svg",
+      "byte_size": 19146,
+      "sha256": "07b79934246618497e4faa0723d530bbd65e260f84cb8c1053520fcce02b6956",
+      "description": "Figure 1: Top 15 SHAP global feature importance bar plot",
+      "source_artifact": "artifacts/cic_ids2017/explanations/shap_xgb_multiclass.npz"
+    },
+    {
+      "relative_path": "figures/fig2_fidelity_curves.png",
+      "filename": "fig2_fidelity_curves.png",
+      "format": "png",
+      "byte_size": 141234,
+      "sha256": "6ef29941e12f163ff1fec40aa53b6b05cfaef2c2770748a32701a175a97b3785",
+      "description": "Figure 2: Empirical explanation fidelity deletion and insertion curves",
+      "source_artifact": "artifacts/explanation_quality_metrics_amended.json"
+    },
+    {
+      "relative_path": "figures/fig2_fidelity_curves.svg",
+      "filename": "fig2_fidelity_curves.svg",
+      "format": "svg",
+      "byte_size": 38317,
+      "sha256": "3b22c05f88eeaef833586eb14400676eb8e69665be4a1149c51160d4e6b81d55",
+      "description": "Figure 2: Empirical explanation fidelity deletion and insertion curves",
+      "source_artifact": "artifacts/explanation_quality_metrics_amended.json"
+    },
+    {
+      "relative_path": "figures/fig3_confusion_matrix_2017.png",
+      "filename": "fig3_confusion_matrix_2017.png",
+      "format": "png",
+      "byte_size": 95989,
+      "sha256": "26b85595a6f2e28b9ef4ba0dd6d62ded5621cbf137a281eb2a7e00c229b83638",
+      "description": "Figure 3: Confusion matrix heatmap for served XGBoost multiclass model",
+      "source_artifact": "artifacts/cic_ids2017/metrics_xgb_multi_v3.json"
+    },
+    {
+      "relative_path": "figures/fig3_confusion_matrix_2017.svg",
+      "filename": "fig3_confusion_matrix_2017.svg",
+      "format": "svg",
+      "byte_size": 32888,
+      "sha256": "b745c1675039eea8658dbce63f92e727bf8f5c4366f521d9346d1b6c6d565a5b",
+      "description": "Figure 3: Confusion matrix heatmap for served XGBoost multiclass model",
+      "source_artifact": "artifacts/cic_ids2017/metrics_xgb_multi_v3.json"
+    },
+    {
+      "relative_path": "figures/fig4_cross_dataset_recall.png",
+      "filename": "fig4_cross_dataset_recall.png",
+      "format": "png",
+      "byte_size": 75114,
+      "sha256": "22a768f05f9996f3107a3d23a52e5d3b6568383e1428abc8053eaa77d57449a6",
+      "description": "Figure 4: Cross-dataset per-class recall comparison bar chart",
+      "source_artifact": "artifacts/cse_cic_ids2018_cross_evaluation.json"
+    },
+    {
+      "relative_path": "figures/fig4_cross_dataset_recall.svg",
+      "filename": "fig4_cross_dataset_recall.svg",
+      "format": "svg",
+      "byte_size": 19037,
+      "sha256": "f534af19dd02339e51680b1c32000c976c4693530e97115765f5e718d7289f5a",
+      "description": "Figure 4: Cross-dataset per-class recall comparison bar chart",
+      "source_artifact": "artifacts/cse_cic_ids2018_cross_evaluation.json"
+    },
+    {
+      "relative_path": "figures/fig5_evasion_curves.png",
+      "filename": "fig5_evasion_curves.png",
+      "format": "png",
+      "byte_size": 108891,
+      "sha256": "8b19b1b6a780300788d755d5516866b010037c3052e78e3436e9f83c1cbedb71",
+      "description": "Figure 5: Adversarial evasion rate and probability drop curves",
+      "source_artifact": "artifacts/adversarial/t8_evasion_results.json"
+    },
+    {
+      "relative_path": "figures/fig5_evasion_curves.svg",
+      "filename": "fig5_evasion_curves.svg",
+      "format": "svg",
+      "byte_size": 33264,
+      "sha256": "be67ac55c4758c7e92ecc4497263e7b58cfedb9147d95cb3f345288cb1048a6a",
+      "description": "Figure 5: Adversarial evasion rate and probability drop curves",
+      "source_artifact": "artifacts/adversarial/t8_evasion_results.json"
+    },
+    {
+      "relative_path": "figures/fig6_poisoning_curves.png",
+      "filename": "fig6_poisoning_curves.png",
+      "format": "png",
+      "byte_size": 61972,
+      "sha256": "0e9c9cefa8f1d58fcd3602ada9ca51cac96c41e5405bcdbecf0154b568d78fb0",
+      "description": "Figure 6: Targeted label poisoning recall degradation curves",
+      "source_artifact": "artifacts/adversarial/t8_label_poisoning_results.json"
+    },
+    {
+      "relative_path": "figures/fig6_poisoning_curves.svg",
+      "filename": "fig6_poisoning_curves.svg",
+      "format": "svg",
+      "byte_size": 17640,
+      "sha256": "0a59eb4ef63aca65084cf7f529edd006dfd24b7b597505b8f9f558fc13cfe000",
+      "description": "Figure 6: Targeted label poisoning recall degradation curves",
+      "source_artifact": "artifacts/adversarial/t8_label_poisoning_results.json"
+    },
+    {
+      "relative_path": "tables/t1_multiseed_headline_comparison.csv",
+      "filename": "t1_multiseed_headline_comparison.csv",
+      "format": "csv",
+      "byte_size": 664,
+      "sha256": "fc09812cac99fd6022b83b8923514b129e871925d3dde358925fed6901b27a73",
+      "description": "Table 1: Multi-seed headline comparison across 5 seeds on test_v3",
+      "source_artifact": "artifacts/cic_ids2017/multi_seed/t8_multiseed_headline_comparison.json"
+    },
+    {
+      "relative_path": "tables/t1_multiseed_headline_comparison.md",
+      "filename": "t1_multiseed_headline_comparison.md",
+      "format": "md",
+      "byte_size": 1361,
+      "sha256": "9c05243f4b1d57839c98e45a5c2cdd29f08c693a8a9ab9e080b9acd6df18430c",
+      "description": "Table 1: Multi-seed headline comparison across 5 seeds on test_v3",
+      "source_artifact": "artifacts/cic_ids2017/multi_seed/t8_multiseed_headline_comparison.json"
+    },
+    {
+      "relative_path": "tables/t2_benchmark_and_baselines.csv",
+      "filename": "t2_benchmark_and_baselines.csv",
+      "format": "csv",
+      "byte_size": 1682,
+      "sha256": "bbba5a75654ae9b12d7838494f46f64e8226649a8b49418fb3baff1510a2649f",
+      "description": "Table 2: Benchmark comparison and baselines across NSL-KDD, CIC-IDS2017, and 2018",
+      "source_artifact": "artifacts/cic_ids2017/metrics_xgb_multi_v3.json; artifacts/cse_cic_ids2018_cross_evaluation.json"
+    },
+    {
+      "relative_path": "tables/t2_benchmark_and_baselines.md",
+      "filename": "t2_benchmark_and_baselines.md",
+      "format": "md",
+      "byte_size": 2761,
+      "sha256": "fe1a01cb83396c73fb5597e2e3cb310236c5b082a0d6fae3df74061b61ec593b",
+      "description": "Table 2: Benchmark comparison and baselines across NSL-KDD, CIC-IDS2017, and 2018",
+      "source_artifact": "artifacts/cic_ids2017/metrics_xgb_multi_v3.json; artifacts/cse_cic_ids2018_cross_evaluation.json"
+    },
+    {
+      "relative_path": "tables/t3_explanation_quality.csv",
+      "filename": "t3_explanation_quality.csv",
+      "format": "csv",
+      "byte_size": 748,
+      "sha256": "e1ed89fcaf5356298caf181d78faddede899a38ec286304211c44e18d6cabdb0",
+      "description": "Table 3: Explanation quality metrics (fidelity, stability, consistency, sparsity)",
+      "source_artifact": "artifacts/explanation_quality_metrics_amended.json"
+    },
+    {
+      "relative_path": "tables/t3_explanation_quality.md",
+      "filename": "t3_explanation_quality.md",
+      "format": "md",
+      "byte_size": 2616,
+      "sha256": "b99730ca500eb86f8bd881f3ca0f79fa634a657091b33b7d8612ae39732f809a",
+      "description": "Table 3: Explanation quality metrics (fidelity, stability, consistency, sparsity)",
+      "source_artifact": "artifacts/explanation_quality_metrics_amended.json"
+    },
+    {
+      "relative_path": "tables/t4_cse_cic_ids2018_cross_evaluation.csv",
+      "filename": "t4_cse_cic_ids2018_cross_evaluation.csv",
+      "format": "csv",
+      "byte_size": 1695,
+      "sha256": "3f0b310110f176d7fbb966f18340e8e254cadb00644c71769bfb888e9d8df844",
+      "description": "Table 4: CSE-CIC-IDS2018 out-of-distribution evaluation across 16.2M flows",
+      "source_artifact": "artifacts/cse_cic_ids2018_cross_evaluation.json"
+    },
+    {
+      "relative_path": "tables/t4_cse_cic_ids2018_cross_evaluation.md",
+      "filename": "t4_cse_cic_ids2018_cross_evaluation.md",
+      "format": "md",
+      "byte_size": 3995,
+      "sha256": "5e0801330a0e03012d1b3107c3449961b578d6fcab5cba5ba564699a988be014",
+      "description": "Table 4: CSE-CIC-IDS2018 out-of-distribution evaluation across 16.2M flows",
+      "source_artifact": "artifacts/cse_cic_ids2018_cross_evaluation.json"
+    },
+    {
+      "relative_path": "tables/t5_adversarial_evasion.csv",
+      "filename": "t5_adversarial_evasion.csv",
+      "format": "csv",
+      "byte_size": 1567,
+      "sha256": "f25f00cd482a0c561fa816ce287c9f6d497d9ba08ffd505a6242fe99b9352c6d",
+      "description": "Table 5: Feature-space adversarial evasion sweeps and transferability",
+      "source_artifact": "artifacts/adversarial/t8_evasion_results.json"
+    },
+    {
+      "relative_path": "tables/t5_adversarial_evasion.md",
+      "filename": "t5_adversarial_evasion.md",
+      "format": "md",
+      "byte_size": 4210,
+      "sha256": "7802e5f24f4dd1d3e1df296d96616100d6b4e46af8a6a60ddf52749074f3a152",
+      "description": "Table 5: Feature-space adversarial evasion sweeps and transferability",
+      "source_artifact": "artifacts/adversarial/t8_evasion_results.json"
+    },
+    {
+      "relative_path": "tables/t6_explanation_manipulation.csv",
+      "filename": "t6_explanation_manipulation.csv",
+      "format": "csv",
+      "byte_size": 1545,
+      "sha256": "414486b34a593d3b4dbaa7db1565174570942659d6e4769538db3898724c1ce7",
+      "description": "Table 6: Adversarial explanation manipulation under prediction invariance",
+      "source_artifact": "artifacts/adversarial/t8_explanation_manipulation_results.json"
+    },
+    {
+      "relative_path": "tables/t6_explanation_manipulation.md",
+      "filename": "t6_explanation_manipulation.md",
+      "format": "md",
+      "byte_size": 3351,
+      "sha256": "c3bdaf1d03a988ef6de2c234d9aba58ba6d13065b0518856d0de378f5838e70e",
+      "description": "Table 6: Adversarial explanation manipulation under prediction invariance",
+      "source_artifact": "artifacts/adversarial/t8_explanation_manipulation_results.json"
+    },
+    {
+      "relative_path": "tables/t7_label_poisoning.csv",
+      "filename": "t7_label_poisoning.csv",
+      "format": "csv",
+      "byte_size": 1049,
+      "sha256": "8984d1ef215c81a0d0a5f39e016a627f3945341c817eb6b35a1ca3aa4e1bc24e",
+      "description": "Table 7: Training label poisoning sweeps",
+      "source_artifact": "artifacts/adversarial/t8_label_poisoning_results.json"
+    },
+    {
+      "relative_path": "tables/t7_label_poisoning.md",
+      "filename": "t7_label_poisoning.md",
+      "format": "md",
+      "byte_size": 1976,
+      "sha256": "b0496ececc68ac2a220bb459474bae22cdc95fcbdce14604714f3969c6813a8b",
+      "description": "Table 7: Training label poisoning sweeps",
+      "source_artifact": "artifacts/adversarial/t8_label_poisoning_results.json"
+    },
+    {
+      "relative_path": "tables/t8_evasion_feature_semantics.csv",
+      "filename": "t8_evasion_feature_semantics.csv",
+      "format": "csv",
+      "byte_size": 1317,
+      "sha256": "1a3dd25e55ce4caf86ce726b76fc3d2086a862661f8ec719226d7f1aa729ed6f",
+      "description": "Table 8: Adversarial feature transformation semantics and physical constraints",
+      "source_artifact": "artifacts/adversarial/t8_limitations_and_threat_model.md"
+    },
+    {
+      "relative_path": "tables/t8_evasion_feature_semantics.md",
+      "filename": "t8_evasion_feature_semantics.md",
+      "format": "md",
+      "byte_size": 2502,
+      "sha256": "24a88e05f7fff92e946c3ef013f7b83f1e3e4ac84f94affde65c4c9ee38170b7",
+      "description": "Table 8: Adversarial feature transformation semantics and physical constraints",
+      "source_artifact": "artifacts/adversarial/t8_limitations_and_threat_model.md"
+    }
+  ]
+}

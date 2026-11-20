@@ -1,0 +1,15 @@
+# Dummy configuration for reproducibility and experiment logger verification (T0.4)
+experiment:
+  name: "dummy_logger_test"
+  task: "T0.4"
+  seed: 42
+
+data:
+  name: "dummy"
+  n_samples: 100
+  n_features: 10
+  n_classes: 2
+
+model:
+  type: "dummy"
+  strategy: "most_frequent"

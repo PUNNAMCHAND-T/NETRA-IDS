@@ -1,0 +1,47 @@
+# syntax=docker/dockerfile:1
+# UNTESTED: Docker engine not installed on host workstation (Rule H2)
+# Pinned slim base image
+FROM python:3.11.9-slim
+
+# Prevent Python from writing .pyc files and enable unbuffered logging
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PORT=8000
+
+# Install minimal runtime dependencies (curl for healthcheck)
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends curl && \
+    rm -rf /var/lib/apt/lists/*
+
+# Create unprivileged non-root user and group
+RUN groupadd -g 1000 appgroup && \
+    useradd -u 1000 -g appgroup -s /bin/bash -m appuser
+
+WORKDIR /app
+
+# Install pinned Python dependencies
+COPY requirements.lock /app/requirements.lock
+RUN pip install --no-cache-dir -r /app/requirements.lock
+
+# Copy source code and pyproject.toml
+COPY pyproject.toml /app/pyproject.toml
+COPY src/ /app/src/
+
+# Install local package in editable or standard mode without downloading new packages
+RUN pip install --no-cache-dir --no-deps -e /app
+
+# Ensure proper permissions
+RUN chown -R appuser:appgroup /app
+
+# Drop root privileges
+USER appuser
+
+# Expose internal API port
+EXPOSE 8000
+
+# Healthcheck hitting unauthenticated /health endpoint
+HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
+    CMD curl -f http://localhost:8000/health || exit 1
+
+# Start FastAPI application
+CMD ["uvicorn", "ids.api.app:app", "--host", "0.0.0.0", "--port", "8000"]

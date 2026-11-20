@@ -1,0 +1,38 @@
+# Configuration for NSL-KDD Baseline Models (Phase 1: Task T1.2)
+seed: 42
+data:
+  train_path: "data/nsl_kdd/KDDTrain+.txt"
+  test_path: "data/nsl_kdd/KDDTest+.txt"
+  scaler_type: "standard"
+  remove_cross_split_duplicates: true
+
+random_forest:
+  n_estimators: 100
+  max_depth: 20
+  min_samples_split: 5
+  class_weight: "balanced"
+  n_jobs: -1
+
+xgboost:
+  n_estimators: 100
+  max_depth: 6
+  learning_rate: 0.1
+  subsample: 0.8
+  colsample_bytree: 0.8
+  tree_method: "hist"
+  n_jobs: -1
+
+dnn:
+  hidden_dims: [128, 64, 32]
+  dropout: 0.2
+  learning_rate: 0.001
+  weight_decay: 1.0e-4
+  batch_size: 256
+  epochs: 25
+  early_stopping_patience: 5
+
+svm:
+  c: 1.0
+  max_iter: 2000
+  class_weight: "balanced"
+  crammer_singer_timeout: 600

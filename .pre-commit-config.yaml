@@ -1,0 +1,47 @@
+# NETRA-IDS Pre-commit Configuration
+# Runs locally installed tools at exact pinned versions in .venv
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-added-large-files
+        args: ['--maxkb=500']
+      - id: check-json
+      - id: check-merge-conflict
+
+  - repo: local
+    hooks:
+      - id: ruff
+        name: ruff check
+        entry: .venv/Scripts/ruff.exe check
+        language: system
+        types: [python]
+        require_serial: true
+
+      - id: mypy
+        name: mypy type check
+        entry: .venv/Scripts/mypy.exe
+        language: system
+        types: [python]
+        require_serial: true
+        pass_filenames: false
+        args: ["src", "tests", "scripts"]
+
+      - id: bandit
+        name: bandit security scanner
+        entry: .venv/Scripts/bandit.exe
+        language: system
+        types: [python]
+        require_serial: true
+        pass_filenames: false
+        args: ["-r", "src/"]
+
+      - id: gitleaks
+        name: gitleaks secret scanner
+        entry: .venv/Scripts/gitleaks.exe protect --staged --verbose
+        language: system
+        pass_filenames: false
